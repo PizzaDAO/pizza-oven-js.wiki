@@ -14,3 +14,6 @@
     "instructions": { things_like_bake_for_30_minutes }
 }
 ```
+
+* draw - to select at random
+* render - to display something on screen (in a browser)
